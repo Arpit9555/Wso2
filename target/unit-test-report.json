@@ -1,0 +1,24 @@
+{
+  "c:\\xampp\\htdocs\\HelloWorldService/src/test/wso2mi/HelloWorldTest.xml": {
+    "deploymentStatus": "PASSED",
+    "mediationStatus": "PASSED",
+    "currentTestCase": "HelloWorldAPI",
+    "testCases": [
+      {
+        "testCaseName": "HelloWorldAPI",
+        "mediationStatus": "PASSED",
+        "assertionStatus": "FAILED",
+        "failureAssertions": [
+          {
+            "assertionType": "assertEquals",
+            "assertionExpression": "$body",
+            "actual": "{\"Hello\":\"WorldTest\"}",
+            "expected": "{\"Hello\":\"World\"}",
+            "message": "Actual payload is not equals to the expected value"
+          }
+        ]
+      }
+    ]
+  },
+  "Time elapsed (ms)": 76332
+}
